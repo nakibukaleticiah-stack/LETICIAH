@@ -1,0 +1,231 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>St. Raphael Vocational Secondary School - Birunduma</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    line-height:1.6;
+    color:#333;
+}
+
+header{
+    background:#004080;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#002b57;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+.hero{
+    background:url('school.jpg') center/cover;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+    background-color:#0059b3;
+}
+
+.hero h1{
+    font-size:3em;
+}
+
+.section{
+    padding:50px 10%;
+}
+
+.section h2{
+    color:#004080;
+    margin-bottom:20px;
+}
+
+.programs{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#f4f4f4;
+    padding:20px;
+    border-radius:10px;
+}
+
+footer{
+    background:#004080;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>St. Raphael Vocational Secondary School</h1>
+    <p>Birunduma,kyarubambura,Rugaaga,Isingiro District, Uganda</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h1>Welcome to St. Raphael Vocational Secondary School</h1>
+<p>Scientia Divitia Est </p>
+</section>
+
+<section id="about" class="section">
+<h2>About Us</h2>
+<p
+St. Raphael Vocational Secondary School is committed to providing
+quality education and vocational skills that prepare learners for
+employment, entrepreneurship, and higher education.
+
+<section id="mission">
+<h2> our mission</h2>
+<hp>
+To provide holistic education that equally cultivates a students' mind, body and spirit
+</p>
+
+<section id="vision">
+<h2 our vision</h2>
+<p>
+To shape morally upright, God fearing and competent citizens who actively transform society and built a better world
+</p>
+
+
+</p>
+</section>
+
+<section id="subjects" class="section">
+<h2>Our Programs</h2>
+<div class="subjects">
+<div class="card">
+<h3>Computer Studies and digital training skills</h3>
+<p>ICT.</p>
+</div>
+
+<div class="card">
+<h3>Agriculture</h3>
+<p>agriculture skills and application.</p>
+</div>
+
+<div class="card">
+<h3>entrepreneurship</h3>
+<p>self reliant learners.</p>
+</div>
+
+ <div class="card">
+ <h3> art & Design</h3>
+ <p>Practical skills for self-employment and industry.</p>
+ </div>
+
+ <div class="card">
+ <h3>languages</h3>
+ <p> kiswahili, literature,english, runyankole rukiga.</p>
+ </div>
+
+<div class="card">
+<h3>other subjects<h3>
+<p> geography, history.</p>
+</div>
+
+<div class="card">
+<h3>cre<h3>
+<p> instilling moral religious uprightness.</p>
+</div>
+
+<div class="card">
+<h3>all compulsory subjects as per the National Curriculum Development Centre.</h3>
+<h3> mathematics, physics, chemistry,biology.</p>
+</div>
+
+</section>
+<section id="gallery" class="section">
+<h2>School Gallery</h2>
+<p>Add pictures of classrooms, workshops, students and school events here.</p>
+
+</section>
+<section id="contact" class="section">
+<h2>Contact Us</h2>
+
+<p><strong>School:</strong> St. Raphael Vocational Secondary School</p>
+<p><strong>Location:</strong> Birunduma, Kyarubambura, Rugaaga, Bukanga, Isingiro District, Uganda</p>
+<p><strong>Email:</strong>straphaelsecondary@gmail.com</p>
+<p><strong>Phone:</strong> +256 774841961/703841961</p>
+</section>
+
+<footer>
+<p>&copy; 2026 St. Raphael Vocational Secondary School - Birunduma</p>
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
